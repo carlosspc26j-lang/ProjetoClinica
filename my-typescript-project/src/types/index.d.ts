@@ -1,0 +1,1 @@
+// Este arquivo define tipos e interfaces que são utilizados em todo o projeto, ajudando a garantir a tipagem correta.
